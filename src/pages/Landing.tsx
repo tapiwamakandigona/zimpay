@@ -28,19 +28,18 @@ export function Landing() {
             <section className="hero">
                 <div className="hero-content">
                     <div className="hero-badge animate-fadeInDown">
-                        <span>🚀</span> Banking Made Simple
+                        <span>🚀</span> Banking simulation
                     </div>
                     <h1 className="hero-title animate-fadeInUp">
-                        Send Money <span className="gradient-text">Instantly</span>
+                        Send Demo Funds <span className="gradient-text">Instantly</span>
                         <br />Anywhere, Anytime
                     </h1>
                     <p className="hero-subtitle animate-fadeInUp stagger-1">
-                        Experience the future of digital banking. Transfer funds securely to anyone
-                        using just their username or phone number.
+                        Practise transfers with a simulated balance. No real money moves. Use test data only.
                     </p>
                     <div className="hero-cta animate-fadeInUp stagger-2">
                         <Link to="/signup" className="btn btn-primary btn-lg">
-                            Create Free Account
+                            Create Demo Account
                             <span className="cta-arrow">→</span>
                         </Link>
                         <Link to="/login" className="btn btn-secondary btn-lg">
@@ -50,7 +49,7 @@ export function Landing() {
                     <div className="hero-stats animate-fadeInUp stagger-3">
                         <div className="stat">
                             <span className="stat-value">$1,000</span>
-                            <span className="stat-label">Starting Balance</span>
+                            <span className="stat-label">Virtual Balance</span>
                         </div>
                         <div className="stat-divider"></div>
                         <div className="stat">
@@ -59,8 +58,8 @@ export function Landing() {
                         </div>
                         <div className="stat-divider"></div>
                         <div className="stat">
-                            <span className="stat-value">100%</span>
-                            <span className="stat-label">Secure</span>
+                            <span className="stat-value">Demo</span>
+                            <span className="stat-label">Environment</span>
                         </div>
                     </div>
                 </div>
@@ -175,7 +174,7 @@ export function Landing() {
             <section className="cta-section">
                 <div className="cta-container glass-card">
                     <h2>Ready to Start?</h2>
-                    <p>Join ZimPay today and experience modern banking</p>
+                    <p>Try ZimPay with simulated funds</p>
                     <Link to="/signup" className="btn btn-primary btn-lg">
                         Create Your Free Account
                     </Link>
