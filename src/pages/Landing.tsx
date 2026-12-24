@@ -19,7 +19,7 @@ export function Landing() {
                             {theme === 'dark' ? '☀️' : '🌙'}
                         </button>
                         <Link to="/login" className="btn btn-ghost">Login</Link>
-                        <Link to="/signup" className="btn btn-primary">Get Started</Link>
+                        <Link to="/signup" className="btn btn-primary">Try Demo</Link>
                     </div>
                 </div>
             </nav>
@@ -102,24 +102,24 @@ export function Landing() {
                 <div className="features-container">
                     <div className="section-header">
                         <span className="section-badge">Features</span>
-                        <h2>Everything You Need</h2>
-                        <p>Modern banking experience at your fingertips</p>
+                        <h2>Explore the demo</h2>
+                        <p>Try a transfer without spending real money.</p>
                     </div>
                     <div className="features-grid">
                         <div className="feature-card glass-card animate-fadeInUp">
                             <div className="feature-icon">💸</div>
                             <h3>Instant Transfers</h3>
-                            <p>Send money to anyone instantly using their username or phone number. No waiting, no delays.</p>
+                            <p>Send virtual funds to another demo account by username or phone number.</p>
                         </div>
                         <div className="feature-card glass-card animate-fadeInUp stagger-1">
                             <div className="feature-icon">🔒</div>
-                            <h3>Secure & Safe</h3>
-                            <p>Bank-grade security with encrypted transactions. Your money and data are always protected.</p>
+                            <h3>Test accounts</h3>
+                            <p>Use fictional details. Never enter a bank password, card number or account number.</p>
                         </div>
                         <div className="feature-card glass-card animate-fadeInUp stagger-2">
                             <div className="feature-icon">📱</div>
                             <h3>Mobile First</h3>
-                            <p>Optimized for all devices. Manage your finances on the go from any smartphone or computer.</p>
+                            <p>Try the same transfer on your phone or computer.</p>
                         </div>
                         <div className="feature-card glass-card animate-fadeInUp stagger-3">
                             <div className="feature-icon">🌙</div>
@@ -129,7 +129,7 @@ export function Landing() {
                         <div className="feature-card glass-card animate-fadeInUp stagger-4">
                             <div className="feature-icon">📊</div>
                             <h3>Transaction History</h3>
-                            <p>Track all your payments and receipts in one place. Always know where your money goes.</p>
+                            <p>Review incoming and outgoing demo transfers in one place.</p>
                         </div>
                         <div className="feature-card glass-card animate-fadeInUp stagger-5">
                             <div className="feature-icon">⚡</div>
@@ -146,7 +146,7 @@ export function Landing() {
                     <div className="section-header">
                         <span className="section-badge">How It Works</span>
                         <h2>Get Started in Minutes</h2>
-                        <p>Three simple steps to financial freedom</p>
+                        <p>Try a simulated payment in three steps.</p>
                     </div>
                     <div className="steps">
                         <div className="step-card">
@@ -157,14 +157,14 @@ export function Landing() {
                         <div className="step-arrow">→</div>
                         <div className="step-card">
                             <div className="step-number">2</div>
-                            <h3>Get $1,000</h3>
-                            <p>Receive your starting balance instantly – ready to use immediately.</p>
+                            <h3>Get a virtual $1,000</h3>
+                            <p>The starting balance is for testing only and has no cash value.</p>
                         </div>
                         <div className="step-arrow">→</div>
                         <div className="step-card">
                             <div className="step-number">3</div>
                             <h3>Start Sending</h3>
-                            <p>Transfer money to friends using their username or phone number.</p>
+                            <p>Send virtual funds to another demo user.</p>
                         </div>
                     </div>
                 </div>
